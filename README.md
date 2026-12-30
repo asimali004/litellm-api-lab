@@ -4,7 +4,11 @@ Pinned version: `1.116.0`
 
 Mock-supported or local examples; provider-specific live behavior is not asserted. 127 exercised local and fixture paths, 44 endpoint families reviewed; no real provider calls.
 
-[Open notebook](./litellm-routing-apis-and-evaluation.ipynb) · [Kaggle notebook (with verified outputs)](https://www.kaggle.com/code/syedasimalishah/litellm-routing-apis-and-evaluation) · [Interactive API tree](https://asimali004.github.io/ai-engineering-api-notebooks/litellm.html) · [Downloadable HTML tree](./api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Open notebook](./litellm-routing-apis-and-evaluation.ipynb) · [Kaggle notebook (with verified outputs)](https://www.kaggle.com/code/syedasimalishah/litellm-routing-apis-and-evaluation) · [Downloadable HTML tree](./api-tree.html) · [13-library hub](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![LiteLLM API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/litellm.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/litellm.html)** — expand branches, search sections and inspect the learning tree.
 
 ## Repository guide
 
